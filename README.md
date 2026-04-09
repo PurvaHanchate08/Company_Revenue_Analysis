@@ -1,11 +1,16 @@
 # 📊 Company Revenue Analysis
 
-This project analyzes company data using Python and Pandas to extract meaningful business insights.
+This project analyzes company data using Python and Pandas to extract meaningful business insights related to revenue, industry, and location.
+
+## 🎯 Objective
+To understand company performance and identify top-performing industries using real-world data.
 
 ## 🔍 Features
-- Data loading and exploration
+- Data loading and preprocessing
+- Data exploration (head, shape, info, describe)
 - Top companies by revenue
-- Industry-wise analysis using groupby
+- Filtering companies by state
+- Industry-wise revenue analysis using groupby()
 - Data visualization using matplotlib
 
 ## 🛠️ Technologies Used
@@ -14,11 +19,14 @@ This project analyzes company data using Python and Pandas to extract meaningful
 - Matplotlib
 - Jupyter Notebook
 
-## 📈 Insights
-- Identified top-performing companies
-- Compared industries based on revenue
-- Visualized trends using graphs
+## 📈 Key Insights
+- Identified top revenue-generating companies
+- Compared industries based on average revenue
+- Visualized trends using bar charts
 
 ## 🚀 Future Scope
-- Add dashboard using Tableau/Power BI
+- Build interactive dashboards (Tableau / Power BI)
 - Apply machine learning for predictions
+
+## 📂 Dataset
+Inc5000 Company Dataset (2014)
